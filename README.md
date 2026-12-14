@@ -129,9 +129,4 @@ Due to size constraints, the raw data is not included in this repository. To rep
 ---
 
 ## Authors
-Developed in a team of three as part of a university project. We all collaborated on the overall design of the system.
-
-**My contributions:**
-- Built the complete Reddit sentiment enrichment (notebooks 4 and 5): data collection via the Reddit API, sentiment scoring and reranking
-- Contributed to the model evaluation
-- Contributed to combining the components into the full system
+Developed in a team of three as part of a university project.
